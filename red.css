@@ -1,0 +1,239 @@
+
+/* Universal CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: white;
+}
+
+
+/* Navigation Bar */
+header {
+    width: 100%;
+    background-color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+}
+
+.logo {
+    width: 150px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: blue;
+}
+
+
+/* Home Section */
+.section_home {
+    width: 100%;
+}
+
+.section_home img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* About Section */
+.about_section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 40px;
+}
+
+.about_image,
+.about_content {
+    width: 50%;
+}
+
+.about_section img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+}
+
+.about_content h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+    color: black;
+}
+
+.about_content p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #555;
+}
+
+.about_content button {
+    width: 150px;
+    height: 50px;
+    color: white;
+    background-color: black;
+    margin-top: 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.about_content button:hover {
+    background-color: blue;
+}
+
+ 
+
+
+/* Footer Section */
+.footer {
+    color: white;
+    background-color: black;
+    padding: 40px 30px;
+}
+
+.footer-section {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    padding-bottom: 40px;
+}
+
+.box {
+    width: 33.33%;
+}
+
+.box h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.box h2 span {
+    color: blue;
+}
+
+.box h3 {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.box p {
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.box ul {
+    list-style: none;
+}
+
+.box ul li {
+    margin-bottom: 15px;
+}
+
+.box ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.box ul li a:hover {
+    color: blue;
+}
+
+
+/* Copyright Section */
+.endline {
+    border-top: 1px solid white;
+    text-align: center;
+    padding-top: 25px;
+    margin-top: 10px;
+}
+
+.endline p {
+    font-size: 16px;
+}
+
+
+/* Mobile Responsive Design */
+@media (max-width: 480px) {
+
+    .navbar {
+        padding: 10px 15px;
+    }
+
+    .logo {
+        width: 120px;
+        height: 80px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links li a {
+        font-size: 14px;
+    }
+
+    .section_home img {
+        height: 230px;
+    }
+
+    .about_section {
+        padding: 30px 15px;
+    }
+
+    .about_section img {
+        height: 220px;
+    }
+
+    .about_content h2 {
+        font-size: 30px;
+    }
+
+    .about_content p {
+        font-size: 16px;
+    }
+    .footer {
+        padding: 30px 20px;
+    }
+
+    .endline p {
+        font-size: 13px;
+    }
+
+}
